@@ -3,7 +3,7 @@ Welcome to the Geosoft2 wiki!
 Dokumente
 
 Gant-Chart
-https://wwums-my.sharepoint.com/❌/g/personal/llong_on_wwu_de/EYDWVW3So5pMuFYYR753G0cBBvRlt_0iM8bVVemklwO3ww?e=9TcWsB
+[https://wwums-my.sharepoint.com/❌/g/personal/llong_on_wwu_de/EYDWVW3So5pMuFYYR753G0cBBvRlt_0iM8bVVemklwO3ww?e=9TcWsB](https://wwums-my.sharepoint.com/:x:/g/personal/llong_on_wwu_de/EYDWVW3So5pMuFYYR753G0cBBvRlt_0iM8bVVemklwO3ww?e=9TcWsB)
 
 Quellen
 
